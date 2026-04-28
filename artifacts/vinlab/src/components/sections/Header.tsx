@@ -16,8 +16,9 @@ export function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const navLinks = [
-    { name: "Home", href: "/" },
+  const navLinks: Array<{ name: string; href: string; routed?: boolean }> = [
+    { name: "Home", href: "/", routed: true },
+    { name: "Home 2", href: "/home-2", routed: true },
     { name: "About", href: "#about" },
     { name: "Products", href: "#products" },
     { name: "Services", href: "#services" },
@@ -49,12 +50,21 @@ export function Header() {
             <ul className="flex items-center gap-6">
               {navLinks.map((link) => (
                 <li key={link.name}>
-                  <a
-                    href={link.href}
-                    className="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors"
-                  >
-                    {link.name}
-                  </a>
+                  {link.routed ? (
+                    <Link
+                      href={link.href}
+                      className="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors"
+                    >
+                      {link.name}
+                    </Link>
+                  ) : (
+                    <a
+                      href={link.href}
+                      className="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors"
+                    >
+                      {link.name}
+                    </a>
+                  )}
                 </li>
               ))}
             </ul>
@@ -86,13 +96,23 @@ export function Header() {
             <ul className="flex flex-col gap-2">
               {navLinks.map((link) => (
                 <li key={link.name}>
-                  <a
-                    href={link.href}
-                    className="block py-3 px-4 text-base font-medium text-slate-800 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition-colors"
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    {link.name}
-                  </a>
+                  {link.routed ? (
+                    <Link
+                      href={link.href}
+                      className="block py-3 px-4 text-base font-medium text-slate-800 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition-colors"
+                      onClick={() => setMobileMenuOpen(false)}
+                    >
+                      {link.name}
+                    </Link>
+                  ) : (
+                    <a
+                      href={link.href}
+                      className="block py-3 px-4 text-base font-medium text-slate-800 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition-colors"
+                      onClick={() => setMobileMenuOpen(false)}
+                    >
+                      {link.name}
+                    </a>
+                  )}
                 </li>
               ))}
             </ul>

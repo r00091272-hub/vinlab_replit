@@ -1,0 +1,241 @@
+Design a visually stunning, modern, and highly interactive homepage UI for a company named "Vinlab".
+
+Vinlab provides:
+
+* Laboratory Equipment & Scientific Instruments
+* Medical & Nursing Training Models
+* Educational Charts, Maps & GIS Solutions
+
+The design should feel like a cutting-edge scientific + technology brand, combining trust, innovation, and clarity.
+
+---
+
+🎯 DESIGN STYLE:
+
+* Style: Futuristic + clean + slightly immersive
+* Theme: Blue + Green gradient ecosystem
+* Feel: Scientific + SaaS + innovation lab
+* Avoid: Old-style corporate, boxed layouts, heavy text blocks
+
+---
+
+🎨 COLOR SYSTEM:
+
+* Primary: Deep Blue (#0B3C5D)
+* Secondary: Emerald Green (#00A86B)
+* Gradient: Blue → Green blends across sections
+* Background: White + very light gradient sections
+* Accent: Soft glowing green highlights
+* Use subtle glow effects, gradients, and glassmorphism (light only)
+
+---
+
+✨ VISUAL EFFECTS TO INCLUDE:
+
+* Gradient overlays (blue → green transitions)
+* Soft glowing elements (buttons, icons, hover states)
+* Glassmorphism cards (light blur + transparency)
+* Smooth hover animations (scale, glow, elevation)
+* Subtle background patterns (grid, particles, abstract waves)
+* Section separators using gradient waves or curves
+
+---
+
+🧩 HOMEPAGE STRUCTURE:
+
+---
+
+1. HEADER (Floating / Glass Effect)
+
+* Semi-transparent header (glass effect)
+* Logo (Vinlab)
+* Menu: Home, About, Products, Services, Blog, Contact
+* CTA Button: "Request Quote" (green gradient + glow)
+
+---
+
+2. HERO SECTION (Immersive + Animated Feel)
+
+* Full-width section with gradient background (blue → green)
+* Abstract tech background (waves / particles / lab visuals)
+
+Heading:
+"Next-Gen Laboratory, Medical & Mapping Solutions"
+
+Subheading:
+"Empowering education, research, and industries with advanced scientific tools and geo-spatial intelligence"
+
+Buttons:
+
+* Explore Solutions (green gradient button with glow)
+* Get Quote (outline style)
+
+Right side:
+
+* 3D-style composition (lab equipment + medical model + map UI blend)
+
+Add floating UI elements or cards (very subtle motion feel)
+
+---
+
+3. TRUST BAR
+
+* Minimal strip with logos or text
+* "Trusted by Institutions, Labs & Organizations"
+
+Use soft green highlight lines or dividers
+
+---
+
+4. ABOUT SECTION (Split + Layered Design)
+
+* Left: Overlapping images/cards (lab + maps + models)
+* Right: Content
+
+Add glassmorphism card behind text
+
+Content:
+Vinlab delivers integrated solutions across laboratory equipment, medical training systems, and educational mapping technologies.
+
+Highlights (with icons):
+
+* 1000+ Products
+* Multi-domain expertise
+* Nationwide supply
+
+CTA: Learn More
+
+---
+
+5. SERVICES SECTION (HIGH IMPACT CARDS)
+
+Create 3 premium cards with hover effects:
+
+A. Laboratory Equipment
+B. Medical & Nursing Models
+C. Charts, Maps & GIS
+
+Design:
+
+* Gradient borders (blue-green glow)
+* Hover = lift + glow + slight zoom
+* Icon + title + short text + arrow CTA
+
+Background: subtle gradient + abstract pattern
+
+---
+
+6. FEATURED PRODUCTS (MODERN GRID)
+
+* Clean grid layout (6–8 items)
+* Card design:
+
+  * Soft shadow
+  * Hover zoom + green glow border
+* Add filter tabs:
+
+  * Lab Equipment
+  * Medical Models
+  * Maps & Charts
+
+Keep spacing generous (premium feel)
+
+---
+
+7. CTA SECTION (FULL WIDTH – VISUAL BREAK)
+
+* Strong gradient background (deep blue → green)
+* Slight animated glow effect
+
+Heading:
+"Build Your Complete Lab or Institutional Setup with Vinlab"
+
+Buttons:
+
+* Request Quote (solid green glow)
+* Talk to Expert (outline)
+
+Add subtle animated lines or particles in background
+
+---
+
+8. WHY CHOOSE US (ICON GRID + EFFECTS)
+
+* 4–6 features in grid
+* Each item:
+
+  * Icon with green glow
+  * Short text
+
+Points:
+
+* One-stop solution
+* High-quality products
+* Wide product range
+* Custom solutions
+* Reliable support
+
+---
+
+9. BLOG SECTION (CARD STYLE)
+
+* 3 blog cards
+* Hover effect:
+
+  * Image zoom
+  * Title highlight in green
+* Clean layout
+
+---
+
+10. FOOTER (DARK + PREMIUM)
+
+* Background: Dark blue
+* Green accents for links and hover
+* Sections:
+
+  * Company
+  * Products
+  * Services
+  * Contact
+
+Include:
+
+* Social icons with hover glow
+* Newsletter field (optional)
+
+---
+
+📱 UX REQUIREMENTS:
+
+* Fully responsive (mobile-first)
+* Smooth spacing and hierarchy
+* Clear CTAs across sections
+* No clutter, no overload
+* Fast visual scanning
+
+---
+
+🎯 FINAL OUTPUT REQUIREMENTS:
+
+* High-fidelity homepage UI
+* Pixel-perfect spacing and alignment
+* Modern animations implied in design
+* Consistent color system (blue + green)
+* Premium, global brand feel
+
+---
+
+IMPORTANT:
+
+Do NOT make it look like a basic catalog website.
+Do NOT overcrowd with products or text.
+
+Focus on:
+
+* Clean layout
+* Strong visual hierarchy
+* Smooth user journey
+* Premium UI experience
+
+The design should feel like a top-tier scientific & tech company website.
