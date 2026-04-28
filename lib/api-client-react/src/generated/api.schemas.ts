@@ -8,3 +8,69 @@
 export interface HealthStatus {
   status: string;
 }
+
+export interface Category {
+  id: number;
+  slug: string;
+  name: string;
+  description: string;
+  icon: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface CategoryInput {
+  /** @minLength 1 */
+  slug: string;
+  /** @minLength 1 */
+  name: string;
+  description?: string;
+  icon?: string;
+}
+
+export type ProductSpecifications = { [key: string]: string };
+
+export interface Product {
+  id: number;
+  slug: string;
+  name: string;
+  categoryId: number;
+  shortDescription: string;
+  description: string;
+  image: string;
+  tag: string;
+  price: string;
+  sku: string;
+  features: string[];
+  specifications: ProductSpecifications;
+  inStock: boolean;
+  featured: boolean;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export type ProductInputSpecifications = { [key: string]: string };
+
+export interface ProductInput {
+  /** @minLength 1 */
+  slug: string;
+  /** @minLength 1 */
+  name: string;
+  categoryId: number;
+  shortDescription?: string;
+  description?: string;
+  image?: string;
+  tag?: string;
+  price?: string;
+  sku?: string;
+  features?: string[];
+  specifications?: ProductInputSpecifications;
+  inStock?: boolean;
+  featured?: boolean;
+}
+
+export type ListProductsParams = {
+  categoryId?: number;
+  featured?: boolean;
+  search?: string;
+};

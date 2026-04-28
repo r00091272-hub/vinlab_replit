@@ -14,3 +14,226 @@ import * as zod from "zod";
 export const HealthCheckResponse = zod.object({
   status: zod.string(),
 });
+
+/**
+ * @summary List all categories
+ */
+export const ListCategoriesResponseItem = zod.object({
+  id: zod.number(),
+  slug: zod.string(),
+  name: zod.string(),
+  description: zod.string(),
+  icon: zod.string(),
+  createdAt: zod.coerce.date(),
+  updatedAt: zod.coerce.date(),
+});
+export const ListCategoriesResponse = zod.array(ListCategoriesResponseItem);
+
+/**
+ * @summary Create a category
+ */
+
+export const CreateCategoryBody = zod.object({
+  slug: zod.string().min(1),
+  name: zod.string().min(1),
+  description: zod.string().optional(),
+  icon: zod.string().optional(),
+});
+
+/**
+ * @summary Get a category by id
+ */
+export const GetCategoryParams = zod.object({
+  id: zod.coerce.number(),
+});
+
+export const GetCategoryResponse = zod.object({
+  id: zod.number(),
+  slug: zod.string(),
+  name: zod.string(),
+  description: zod.string(),
+  icon: zod.string(),
+  createdAt: zod.coerce.date(),
+  updatedAt: zod.coerce.date(),
+});
+
+/**
+ * @summary Update a category
+ */
+export const UpdateCategoryParams = zod.object({
+  id: zod.coerce.number(),
+});
+
+export const UpdateCategoryBody = zod.object({
+  slug: zod.string().min(1),
+  name: zod.string().min(1),
+  description: zod.string().optional(),
+  icon: zod.string().optional(),
+});
+
+export const UpdateCategoryResponse = zod.object({
+  id: zod.number(),
+  slug: zod.string(),
+  name: zod.string(),
+  description: zod.string(),
+  icon: zod.string(),
+  createdAt: zod.coerce.date(),
+  updatedAt: zod.coerce.date(),
+});
+
+/**
+ * @summary Delete a category
+ */
+export const DeleteCategoryParams = zod.object({
+  id: zod.coerce.number(),
+});
+
+/**
+ * @summary List products
+ */
+export const ListProductsQueryParams = zod.object({
+  categoryId: zod.coerce.number().optional(),
+  featured: zod.coerce.boolean().optional(),
+  search: zod.coerce.string().optional(),
+});
+
+export const ListProductsResponseItem = zod.object({
+  id: zod.number(),
+  slug: zod.string(),
+  name: zod.string(),
+  categoryId: zod.number(),
+  shortDescription: zod.string(),
+  description: zod.string(),
+  image: zod.string(),
+  tag: zod.string(),
+  price: zod.string(),
+  sku: zod.string(),
+  features: zod.array(zod.string()),
+  specifications: zod.record(zod.string(), zod.string()),
+  inStock: zod.boolean(),
+  featured: zod.boolean(),
+  createdAt: zod.coerce.date(),
+  updatedAt: zod.coerce.date(),
+});
+export const ListProductsResponse = zod.array(ListProductsResponseItem);
+
+/**
+ * @summary Create a product
+ */
+
+export const CreateProductBody = zod.object({
+  slug: zod.string().min(1),
+  name: zod.string().min(1),
+  categoryId: zod.number(),
+  shortDescription: zod.string().optional(),
+  description: zod.string().optional(),
+  image: zod.string().optional(),
+  tag: zod.string().optional(),
+  price: zod.string().optional(),
+  sku: zod.string().optional(),
+  features: zod.array(zod.string()).optional(),
+  specifications: zod.record(zod.string(), zod.string()).optional(),
+  inStock: zod.boolean().optional(),
+  featured: zod.boolean().optional(),
+});
+
+/**
+ * @summary Get a product by slug
+ */
+export const GetProductBySlugParams = zod.object({
+  slug: zod.coerce.string(),
+});
+
+export const GetProductBySlugResponse = zod.object({
+  id: zod.number(),
+  slug: zod.string(),
+  name: zod.string(),
+  categoryId: zod.number(),
+  shortDescription: zod.string(),
+  description: zod.string(),
+  image: zod.string(),
+  tag: zod.string(),
+  price: zod.string(),
+  sku: zod.string(),
+  features: zod.array(zod.string()),
+  specifications: zod.record(zod.string(), zod.string()),
+  inStock: zod.boolean(),
+  featured: zod.boolean(),
+  createdAt: zod.coerce.date(),
+  updatedAt: zod.coerce.date(),
+});
+
+/**
+ * @summary Get a product by id
+ */
+export const GetProductParams = zod.object({
+  id: zod.coerce.number(),
+});
+
+export const GetProductResponse = zod.object({
+  id: zod.number(),
+  slug: zod.string(),
+  name: zod.string(),
+  categoryId: zod.number(),
+  shortDescription: zod.string(),
+  description: zod.string(),
+  image: zod.string(),
+  tag: zod.string(),
+  price: zod.string(),
+  sku: zod.string(),
+  features: zod.array(zod.string()),
+  specifications: zod.record(zod.string(), zod.string()),
+  inStock: zod.boolean(),
+  featured: zod.boolean(),
+  createdAt: zod.coerce.date(),
+  updatedAt: zod.coerce.date(),
+});
+
+/**
+ * @summary Update a product
+ */
+export const UpdateProductParams = zod.object({
+  id: zod.coerce.number(),
+});
+
+export const UpdateProductBody = zod.object({
+  slug: zod.string().min(1),
+  name: zod.string().min(1),
+  categoryId: zod.number(),
+  shortDescription: zod.string().optional(),
+  description: zod.string().optional(),
+  image: zod.string().optional(),
+  tag: zod.string().optional(),
+  price: zod.string().optional(),
+  sku: zod.string().optional(),
+  features: zod.array(zod.string()).optional(),
+  specifications: zod.record(zod.string(), zod.string()).optional(),
+  inStock: zod.boolean().optional(),
+  featured: zod.boolean().optional(),
+});
+
+export const UpdateProductResponse = zod.object({
+  id: zod.number(),
+  slug: zod.string(),
+  name: zod.string(),
+  categoryId: zod.number(),
+  shortDescription: zod.string(),
+  description: zod.string(),
+  image: zod.string(),
+  tag: zod.string(),
+  price: zod.string(),
+  sku: zod.string(),
+  features: zod.array(zod.string()),
+  specifications: zod.record(zod.string(), zod.string()),
+  inStock: zod.boolean(),
+  featured: zod.boolean(),
+  createdAt: zod.coerce.date(),
+  updatedAt: zod.coerce.date(),
+});
+
+/**
+ * @summary Delete a product
+ */
+export const DeleteProductParams = zod.object({
+  id: zod.coerce.number(),
+});

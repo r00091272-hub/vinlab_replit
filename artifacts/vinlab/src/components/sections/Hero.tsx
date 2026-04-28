@@ -64,9 +64,9 @@ export function Hero() {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-            className="relative lg:ml-auto"
+            className="relative lg:ml-auto lg:max-w-xl px-2 sm:px-8 lg:pl-10 lg:pr-2"
           >
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/20 bg-white/10 backdrop-blur-md p-2">
+            <div className="relative rounded-2xl shadow-2xl border border-white/20 bg-white/10 backdrop-blur-md p-2">
               <div className="rounded-xl overflow-hidden relative">
                 <div className="absolute inset-0 bg-gradient-to-t from-blue-900/40 to-transparent z-10 mix-blend-overlay"></div>
                 <img 
@@ -80,7 +80,7 @@ export function Hero() {
               <motion.div 
                 animate={{ y: [0, -10, 0] }}
                 transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute top-8 -left-8 bg-white/90 backdrop-blur-md border border-slate-100 rounded-xl p-4 shadow-xl flex items-center gap-4 z-20"
+                className="absolute top-6 -left-4 sm:-left-8 bg-white/90 backdrop-blur-md border border-slate-100 rounded-xl p-4 shadow-xl flex items-center gap-4 z-20"
               >
                 <div className="w-10 h-10 rounded-full bg-cyan-100 flex items-center justify-center text-cyan-600">
                   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -96,7 +96,7 @@ export function Hero() {
               <motion.div 
                 animate={{ y: [0, 10, 0] }}
                 transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                className="absolute bottom-12 -right-6 bg-slate-900/90 backdrop-blur-md border border-slate-700 rounded-xl p-4 shadow-xl flex items-center gap-4 z-20"
+                className="absolute bottom-10 -right-2 sm:-right-6 bg-slate-900/90 backdrop-blur-md border border-slate-700 rounded-xl p-4 shadow-xl flex items-center gap-4 z-20"
               >
                 <div className="w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400">
                   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">

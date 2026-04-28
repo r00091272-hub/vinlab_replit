@@ -19,11 +19,11 @@ export function Header() {
   const navLinks: Array<{ name: string; href: string; routed?: boolean }> = [
     { name: "Home", href: "/", routed: true },
     { name: "Home 2", href: "/home-2", routed: true },
+    { name: "Products", href: "/products", routed: true },
     { name: "About", href: "#about" },
-    { name: "Products", href: "#products" },
     { name: "Services", href: "#services" },
     { name: "Blog", href: "#blog" },
-    { name: "Contact", href: "#contact" },
+    { name: "Admin", href: "/admin", routed: true },
   ];
 
   return (
