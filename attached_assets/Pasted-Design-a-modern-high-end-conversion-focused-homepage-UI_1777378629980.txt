@@ -1,0 +1,189 @@
+Design a modern, high-end, conversion-focused homepage UI for a company named "Vinlab".
+
+Vinlab is a multi-domain company offering:
+
+1. Laboratory Equipment & Scientific Instruments
+2. Medical & Nursing Training Models (Anatomy models, CPR manikins, simulators)
+3. Educational Charts, Maps & GIS Solutions
+
+The design should NOT feel like an e-commerce cluttered catalog. Instead, it should feel like a premium B2B scientific and technology solutions provider website.
+
+---
+
+🎯 DESIGN STYLE & VISUAL DIRECTION:
+
+* Style: Clean, futuristic, professional, corporate-tech hybrid
+* Inspiration: Apple-level cleanliness + scientific precision + SaaS clarity
+* Color Palette:
+
+  * Primary: Deep Blue (#0A66C2)
+  * Secondary: Teal / Cyan gradients
+  * Accent: Subtle Purple for tech feel
+  * Background: White / very light grey
+* Typography:
+
+  * Headings: Bold, modern (Poppins / Montserrat)
+  * Body: Clean readable (Open Sans / Inter)
+* Use soft shadows, glassmorphism (very light), gradients, and spacing
+* Avoid clutter, avoid too many borders
+* Use icons, illustrations, and high-quality realistic images
+
+---
+
+🧩 HOMEPAGE STRUCTURE:
+
+1. HEADER (Sticky, minimal, premium)
+
+* Logo (Vinlab)
+* Menu: Home, About, Products, Services, Blog, Contact
+* Highlight CTA button: "Request Quote"
+
+---
+
+2. HERO SECTION (Full width, visually powerful)
+
+* Split layout or centered layout
+* Background: Lab + medical + GIS blended visual
+* Heading:
+  "Complete Laboratory, Medical & Mapping Solutions"
+* Subheading:
+  "Delivering advanced lab equipment, medical training models, and geo-spatial solutions for institutions and industries"
+* Buttons:
+
+  * Explore Products (primary)
+  * Contact Us (secondary)
+* Add subtle animation or floating UI elements
+
+---
+
+3. TRUST / CREDIBILITY STRIP
+
+* Logos or badges
+* Text: "Trusted by Institutions, Labs & Organizations"
+
+---
+
+4. ABOUT SECTION (Modern split layout)
+
+* Left: Image collage (lab + medical + maps)
+* Right:
+
+  * Short intro about Vinlab
+  * Bullet highlights:
+
+    * 1000+ Products
+    * Multi-domain expertise
+    * Nationwide support
+* CTA: "Learn More"
+
+---
+
+5. SERVICES SECTION (MOST IMPORTANT – PREMIUM CARDS)
+
+Create 3 visually stunning cards (hover effects, gradients, icons):
+
+A. Laboratory Equipment
+
+* Microscopes, lab instruments, kits
+
+B. Medical & Nursing Models
+
+* Manikins, anatomical models, simulators
+
+C. Educational Charts, Maps & GIS
+
+* Charts, maps, globes, GIS solutions
+
+Each card should:
+
+* Have icon or illustration
+* Minimal text
+* "Explore" button
+* Hover animation
+
+---
+
+6. FEATURED PRODUCTS PREVIEW (Clean grid, not cluttered)
+
+* Show 6–8 product cards
+* Minimal design
+* Image + title + "View Details"
+* Tabs or filters (Lab / Medical / Maps)
+
+---
+
+7. CTA SECTION (Dark contrast section)
+
+* Background: gradient dark blue/purple
+* Heading:
+  "Looking for Complete Lab or Institutional Setup?"
+* Subtext:
+  "We provide end-to-end solutions tailored for education, healthcare, and research sectors"
+* Buttons:
+
+  * Request Quote
+  * Talk to Expert
+
+---
+
+8. WHY CHOOSE US (Icon-based grid)
+
+* 4–6 features:
+
+  * One-stop solution
+  * High-quality products
+  * Wide product range
+  * Custom solutions
+  * Reliable support
+* Use clean icons + short text
+
+---
+
+9. BLOG SECTION
+
+* 3 blog cards
+* Image + title + short description
+* Clean modern layout
+
+---
+
+10. FOOTER (Well-structured, premium)
+
+* Columns:
+
+  * Company
+  * Products
+  * Services
+  * Contact
+* Include social icons
+* Minimal but elegant
+
+---
+
+💡 UX REQUIREMENTS:
+
+* Clear hierarchy (no confusion between products & services)
+* Smooth spacing and section separation
+* Mobile responsive design
+* CTA visible in multiple sections
+* Avoid heavy text blocks
+* Focus on visual storytelling
+
+---
+
+🎨 OUTPUT REQUIREMENTS:
+
+* Generate full homepage UI design
+* Use real-world layout spacing and alignment
+* Include realistic images and icons
+* Maintain consistency across all sections
+* Make it look like a premium international brand website
+
+---
+
+IMPORTANT:
+Do NOT make it look like a local catalog website.
+Do NOT overcrowd with products.
+Focus on clarity, premium feel, and user experience.
+
+Goal: The website should instantly communicate that Vinlab is a high-end, trusted, multi-domain solution provider.

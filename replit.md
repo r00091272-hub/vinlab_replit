@@ -16,6 +16,12 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+- `artifacts/vinlab` — Vinlab premium B2B homepage (React + Vite, served at `/`). Single-page marketing site for a multi-domain scientific solutions company (Lab Equipment, Medical Training Models, Educational Charts/Maps/GIS). Sections live in `src/components/sections/`. Frontend-only — no backend required.
+- `artifacts/api-server` — shared Express API server at `/api`.
+- `artifacts/mockup-sandbox` — design canvas at `/__mockup`.
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages

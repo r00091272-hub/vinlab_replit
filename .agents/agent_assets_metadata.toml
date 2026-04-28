@@ -1,0 +1,86 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "SAY_7H7HsI3aQ9td80N58"
+uri = "file://artifacts/vinlab/src/assets/images/hero-visual.png"
+type = "image"
+title = "Hero lab equipment and map"
+
+[[generated]]
+id = "l26dVlL2xAbDb41ndiq-1"
+uri = "file://artifacts/vinlab/src/assets/images/about-scientist.png"
+type = "image"
+title = "Scientist at work"
+
+[[generated]]
+id = "Y4ZTpRYDcEdSEXdGGmQF7"
+uri = "file://artifacts/vinlab/src/assets/images/about-anatomy.png"
+type = "image"
+title = "Anatomical model"
+
+[[generated]]
+id = "0DhYkSKVDKtDcJWVsBH4C"
+uri = "file://artifacts/vinlab/src/assets/images/product-microscope.png"
+type = "image"
+title = "Microscope product"
+
+[[generated]]
+id = "-Er-dWG03AOfQh5EceFWI"
+uri = "file://artifacts/vinlab/src/assets/images/product-centrifuge.png"
+type = "image"
+title = "Centrifuge product"
+
+[[generated]]
+id = "CQRHDrbE1VEiDpGagvP7W"
+uri = "file://artifacts/vinlab/src/assets/images/product-cpr.png"
+type = "image"
+title = "CPR Manikin product"
+
+[[generated]]
+id = "IG0tXwNsclvHD1VyOEb44"
+uri = "file://artifacts/vinlab/src/assets/images/product-skeleton.png"
+type = "image"
+title = "Skeletal model product"
+
+[[generated]]
+id = "bTl7px7ik5Y0DomABg_z9"
+uri = "file://artifacts/vinlab/src/assets/images/product-globe.png"
+type = "image"
+title = "GIS Globe product"
+
+[[generated]]
+id = "sIqtpzWeZXEjJgGf5eruX"
+uri = "file://artifacts/vinlab/src/assets/images/blog-dna.png"
+type = "image"
+title = "Blog DNA sequencing"
+
+[[generated]]
+id = "z9zaVqKpuHt3-373L2_eR"
+uri = "file://artifacts/vinlab/src/assets/images/blog-gis.png"
+type = "image"
+title = "Blog GIS mapping"
+
+[[generated]]
+id = "P2XDzJ-YjqQLfxC3o-nW5"
+uri = "file://artifacts/vinlab/src/assets/images/product-balance.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "37mRd1F-GM1BZTXC65Dx_"
+uri = "file://artifacts/vinlab/src/assets/images/product-map.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "dWuA8LLLNW8qTOnoQwJfz"
+uri = "file://artifacts/vinlab/src/assets/images/product-heart.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "c6p32RpNi_XcBOJxmz5dy"
+uri = "file://artifacts/vinlab/src/assets/images/blog-training.png"
+type = "image"
+title = "generated_image"

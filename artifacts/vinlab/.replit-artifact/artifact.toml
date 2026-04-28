@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Vinlab"
+version = "1.0.0"
+id = "artifacts/vinlab"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21781
+
+[services.development]
+run = "pnpm --filter @workspace/vinlab run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/vinlab", "run", "build" ]
+publicDir = "artifacts/vinlab/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21781"
+BASE_PATH = "/"
