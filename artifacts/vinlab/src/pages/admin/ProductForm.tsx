@@ -8,6 +8,7 @@ import {
   useGetProduct,
   useListCategories,
   getListProductsQueryKey,
+  getGetProductQueryKey,
 } from "@workspace/api-client-react";
 import { AdminLayout } from "@/components/admin/AdminLayout";
 import { Button } from "@/components/ui/button";
@@ -64,7 +65,10 @@ export default function AdminProductForm() {
 
   const { data: categories = [] } = useListCategories();
   const existing = useGetProduct(id ?? 0, {
-    query: isEdit ? { enabled: true } : { enabled: false, queryKey: ["disabled-product"] },
+    query: {
+      enabled: isEdit,
+      queryKey: getGetProductQueryKey(id ?? 0),
+    },
   });
 
   const [form, setForm] = useState<FormState>(empty);
